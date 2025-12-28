@@ -1,0 +1,40 @@
+.bottom-stepper {
+  position: fixed;
+  bottom: 0;
+  width: 375px;
+  height: 56px;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e5e5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #999;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.icon-btn:disabled {
+  color: #ddd;
+  cursor: not-allowed;
+}
+
+.step-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.step-text {
+  font-size: 13px;
+  color: #666;
+  min-width: 50px;
+  text-align: center;
+}
